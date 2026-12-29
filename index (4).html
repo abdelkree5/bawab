@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121a24">
+<title>بواب البيت — معاينة</title>
+<link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogItio2YjYp9ioINin2YTYqNmK2KoiLCAic2hvcnRfbmFtZSI6ICLYp9mE2KjZiNin2KgiLCAiZGVzY3JpcHRpb24iOiAi2KrYrdmD2YUg2YHZiiDZhtiqINin2YTYqNmK2Ko6INin2YTYo9is2YfYstip2Iwg2KfZhNmC2YHZhNiMINin2YTZhdmI2KfYudmK2K8iLCAic3RhcnRfdXJsIjogIi8iLCAic2NvcGUiOiAiLyIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLCAiZGlyIjogInJ0bCIsICJsYW5nIjogImFyIiwgImJhY2tncm91bmRfY29sb3IiOiAiIzEyMWEyNCIsICJ0aGVtZV9jb2xvciI6ICIjMTIxYTI0IiwgImljb25zIjogW3sic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQURuVWxFUVZSNDJ1M2RNVXByUVJTQTRhekIwdHBHclZMWkJDRmdGeXpzdE5FbGlEdElhK2tTNGhhc1hJYkxjQldSQ1Z5TWlKakk5ZDZaYzc3aUIzbEtIbDdtZ3pua3ZMekp3ZUhSV3NyYXhFTVFBQklBRWdBU0FCSUFFZ0FTQUJJQUVnQVNBQklBRWdBU0FCSUFFZ0FTQUJJQUVnQVNBQklBRWdBU0FCSUFFZ0FTQUJJQUVnQVNBQklBRWdBU0FCSUFFZ0JCT3o0OTJlUlpBSkN1K1d5NmZudSszbFMrOWt3QVNOUE41ZG42L2VYdVMrWFBQQnNBd3ZkNGYvSHQ4SGVWNzNsR0FJUzk3NitXaXg4UGYxZjVHWE1CQU9FT2Y3bnIvM2I0dThyUFFnQkFtUHYrUG9kL0c0RzVBSUJ3dys2K1FRQkFrKzF5MzkrMThscWVLUUROM1BkZm42NTZPL3hkNVRYTkJRQ0VHbmIvTWhkQUFFRFkrNzY1QUlBbWU3ZzlIK3p3ZDVXLzA3TUhJTlN3YXpnR3dIM2ZYQUJBSzV1Y1l4LytiUVEyU2dFSU4rd2FqZ0ZvWnBPemxteVVBakRhSm1jdDJTZ0ZJTnl3YXpnR29KbE56cG9RbUFzQUNEZnNHbzRCQ1B2bWxqZk5BQWkzeVZsTE5rb0JDRGZzR280QmNOODNGd0RRMGlabkxka29UUTRnNHJCck9BYkFmZDljQUVBcm01dzJTZ0V3N0JxT0FiREphYU1VQUp1Y05rb0JNT3dhamdGSXY4bHBveFFBdzY3aEdBQnZibm5UREFDYm5EWktBVERzR280QmNOODNGd0JnazlOR2FYb0FobDNEY1VvQTd2dm1nclFBYkhMYUtFMEx3TEJyT0U0THdDYW5qZEtVQUd4eTJpaE5DOEN3YXpoT0M4QW1wNDNTdEFBTXU0Ymp0QURjOTcxcGxoS0FUVTRicFdrQkdIWU54MmtCdU85cjdMbGdkQUI5NVRBTmYzRDd5aERjUXc3bHNQa1hZUUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFFQmJBTXJuNHZmNWtTSGIxZlQvSkFBQXdPQWY5RlRUNXg4QkFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUNFQWJCYUxxcG9QcHYrMis5WVhydVczeE1BQ1FBSkFBa0FDUUFKQUFrQUNRQUpBQWtBQ1FBSkFBa0FDUUFKQUFrQUNRQUpBQWtBQ1FBSkFBa0FDUUFKQUFrQUNRQUpBQWtBQ1FBSkFBa0FDUUFKQUFrQUNRQUpBQWtBQ1FEcHN3OGdUeFZQRXExTmh3QUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBTlFrbEVRVlI0MnUzZE1VckRXeHJHWWRkZ2FXMmpWbFpwUkJEc3hNSk9HMTJDdUlPMGxpNUJ0MkRsTWx5R3E0aWNRRVNNWWpUeDc4bjdQY1VEdzF4bWh1dTltTjl3M3B0dlkzTnJld0lBMUxMaGh3QUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUNBQUFRQUFBQUFJQUFCQUFBSUFBQUFBRUFBQWdBQUFBQVFBQUNBQUFRQUFBQUFJQUFCQUFBSUFBQUFBRUFBQWdBQUFBQVFBQUNBQUFFQUFBZ0FBQUFBUUFBQ0FBQUFBQkFBQUlBQUJBQUFBQUFnQUFFQUFBZ0FBQUFBUUFBQ0FBQUFBQkFBQUlBQUJBQUFBQUFnQUFFQUFBSUFEOElBQkFBQUFBQWdBQUVBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQkFBQUFBQWdBQUVBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQVFBSDRJQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0JZSXhlbm95ay9DeEFBUUJIMzQ1UEp5K1BWVlB2WGZpWWdBSUJnTzN1N2s2ZTdzN2NQLzVuMjc3VS81bWNFQWdBSS9QQi9mamlmKy9DZmFYOU1CSUFBQU1MZSs3LzY0UC9JTGdBRUFCRGc1dkp3NFEvL21mYWY4Yk1EQVFBRWpQMSt5amdRQkFBUTl0Ni9LTHNBRUFEQW1qZzYyRi9KaC8vN0NHai9uWDYySUFDQWdMSGZUeGtIZ2dBQU9uUjdmZnhuSC80ejdYL0R6eG9FQU5ESmUvOHlZNy9makFQdEFrQUFBQUZqUCtOQUVBREFHcjMzLzhlSC8vc0lzQXNBQVFDRWpQMk1BMEVBQUIwYThyM2Zsd2FCQUFBNmVPLy83SkpmTDF3VUJBRUFoSXo5akFOQkFBRGUrKzBDUUFBQVEvak5KYjlldUNnSUFnQUlHZnNaQjRJQUFJcS85OXNGZ0FBQVZtVFZsL3g2aWdBWEJVRUFBQ0ZqUCtOQUVBREFFb2E0NU5jTEZ3VkJBSUQzL29FditmVTBEclFMQUFFQXhuNEZHUWVDQUlDUzcvMlZQL3hkRkFRQkFNWitpQUFRQU9ETGZhcnlwVUVnQUNEeXZiL25TMzR1Q29JQUFJejlqQU5CQUFEZSsrMENRQUFBQzF2blMzNHVDb0lBQUl6OWpBTkJBQURlKyswQ1FBQUFiMUl2K2Jrb0NBSUFNUFl6RGdRQkFEU1ZMdm01S0FnQ0FMejNGNzNrNTZJZ0NBQXc5dk5CYkJ3SUFnRHF2UGY3OEhkUkVBUUFHUHRoSEFnQ0FIeTVENzQwQ0FRQVJMejN1K1Rub2lBSUFERDJ3emdRQkFCNDc4Y3VBQVFBUkhESnowVkJFQUJnN0lkeElBZ0E4TjZQWFFBSUFJamdrcCtMZ2lBQXdOZ1A0MEFRQUpETUpUOFhCVUVBUUxIM2ZtTS9YQlJFQUlDeEg4YUJJQUFnK2IzZmh6OHVDb0lBd05nUGpBTVJBT0RMZmJBTDhLVkJDQUNJZU85M3lROFhCVUVBWU93SHhvRWdBUERlRDNZQkNBQ0k0SklmTGdxQ0FNRFlENHdEUVFEZ3ZSL3NBa0FBRU1FbFAxd1VCQUdBc1I4WUI0SUFJSmxMZnJnb0NBS0FZdS85eG42NEtBZ0NBR00vTUE0RUFVRHllNzhQZjF3VUJBR0FzUjhZQjRJQXdKZjdnQzhOQWdGQXhIdS9TMzY0S0FnQ0FHTS9NQTRFQVlEM2ZyQUxBQUZBQkpmOGNGRVFCQURHZm1BY0NBSUE3LzFnRndBQ2dBZ3UrZUdpSUFnQWpQM0FPQkFFQU1sYzhnTVhCUkVBRkh2dk4vWURGd1VSQUJqN0FjYUJDQUNTMy90OStJT0xnZ2dBalAwQTQwQUVBTDdjQi9DbFFRZ0FJdDc3WGZJREZ3VVJBQmo3QWNhQkNBQzg5d04yQVFnQUlyamtCeTRLSWdBdzlnT01BeEVBZU84SDdBSVFBRVJ3eVE5Y0ZFUUFZT3dIR0FjaUFFam1raCs0S0lnQW9OaDd2N0VmdUNpSUFNRFlEekFPUkFEZ2toL2dvaUFDQUdNL3dEZ1FBWUF2OXdGOGFSQUNBSmY4QUJjRkVRQVkrd0hHZ1FnQXZQY0RkZ0VJQUZ6eUExd1VSQUJnN0FjWUJ5SUE4TjRQMkFVZ0FIREpEM0JSRUFHQXNSOWdISWdBY01uUEpUL0FSVUVFZ0V0K0FDNEtDZ0NNL1FDN0FCRWdBSERKRDNCUkVBR0FzUjlnSElnQXdKZjdBTDQwQ0FHQVMzNkFpNElJQUl6OUFPTkFCQURlK3dHN0FBUUFMdmtCTGdvaUFERDJBNHdERVFCNDd3ZnNBaEFBdU9RSHVDaUlBREQyTS9ZRGpBTVJBQzc1QWJnb2lBQnd5US9BUlVFRWdMRWZnSEVnQXNBbFB3QVhCUkVBeG40QXhvRUNBRi91QStCTGd3UUFMdmtCckl5TGdnSUFZei9BT0JBQmdQZCt3QzRBQWVDU0gwQUpMZ29LQUdNL3Z3Z0E0MEFFZ1BkK0FMc0FCSUJMZmdBbElzQkZRUUZnN0FkZ0hJZ0FjTWtQb0JJWEJRV0FTMzRBaGNlQmRnRUN3TmdQd0RnUUFlQ1NIMENsQ0xBTEVBREdmZ0RHZ1FnQVgrNEQ0RXVERUFBdStRSEVjMUZRQUhUN2ovbTFRazNnRncxay9qL29CUDR4UVFIQUgvTExFdkw0M1lZQVFBQ0FBQUFCZ0FBQUFZQUFBQUVBQWdBQmdBQUFCQUFDQUFFQUNBQUVBQUlBRUFBSUFBUUFJQUFRQUFnQVFBQWdBQkFBZ0FCQUFDQUFBQUdBQUVBQUFBSUFBWUFBQUFRQUFnQUJBQWdBQkFBQ0FCQUFDQUFFQUNBQUVBQUlBRUFBSUFBUUFJQUFRQUFnQUVBQWdBQkFBSUFBUUFDQUFBQUJnQUJBQUFBQ0FBR0FBQUFFQUFJQUFRQUlBQVFBQWdBUUFBZ0FCQUFnQUJBQUNBQkFBQ0FBRUFDQUFFQUFJQUFBQVlBQVFBQUFBZ0FCZ0FBQUJBQUNBQUVBQ0FBRUFBSUFFQUFJQUFRQUlBQVFBQWdBUUFBZ0FCQUFJQUJBQUNBQVFBQWdBRUFBZ0FCQUFDQUFBQUdBQUVBQUFBSUFBWUFBQUFRQUFnQUJBQWdBQkFBQ0FCQUFDQUFFQUNBQUVBQUlBRUFBSUFBUUFJQUFRQUFnQUFBQmdBQkFBQUFDQUFHQUFBQUVBQUlBQVFBSUFBUUFBZ0FRQUFnQUJBQWdBQkFBQ0FBUUFDQUFFQUFnQUJBQUlBQkFBQ0FBRUFDQUFFQUFJQUFBQVlBQVFBQUFBZ0FCZ0FBQUJBQUNBQUVBQ0FBRUFBSUFFQUFJQUFRQWN5NU9SK1grSG10L3p2N2FDd0FFQUFKQUFBZ0FCQUFDQUFFZ0FBUUFBZ0FCZ0FBUUFBSUFBWUFBUUFBSUFBR0FBRUFBSUFBRWdBQkFBQ0FBRUFBQ1FBQWdBQkFBQ0FBQklBQVFBQWdBQklBQUVBQUNBQVFBQWtBQUNBQUJnQUFBQVNBQUJJQUFRQUFnQUJBQUFrQUFJQUFRQUFnQUFTQUFFQUFJQUFTQUFCQUFDQUFFQUFKQUFBZ0FCQUFDQUFFZ0FBUUFBZ0FCZ0FBUUFBSUFBWUFBUUFBSUFBR0FBRUFBQ0FBQmdBQkFBQ0FBQklBQVFBQWdBQkFBQWtBQUlBQVFBQWdBQVNBQUVBQUlBQVNBQUJBQUNBQUVBQUpBQUFnQUJBQUNBQUVnQUFRQUFnQUJnQUFRQUFKQUFJQUFRQUFJQUFFZ0FCQUFJQUFFZ0FBUUFBZ0FCQUFDUUFBSUFBUUFBZ0FCSUFBRUFBSUFBWUFBRUFBQ0FBR0FBRUFBQ0FBQmdBQkFBQ0FBQklBQVFBQWdBQkFBQWtBQUlBQVFBQWdBQVNBQUVBQUlBQVFBQWdBQmdBQVFBQUlBQVlBQVFBQUlBQUdBQUVBQUlBQUVnQUJBQUNBQUVBQUNRQUFnQUJBQUNBQUJJQUFRQUFnQUJJQUFFQUFJQUFRQUFrQUFDQUFCQUFJQUFTQUFCSUFBUUFENElTQUFCSUFBRUFBSUFBU0FYNVlDUUFBSUFBUUFBZ0FCSUFBRUFBSUFBWUFBRUFBQ0FBR0FBRUFBQ0FBQmdBQkFBQ0FBQklBQVFBQWdBQkFBQWtBQUlBQVFBQWdBQVNBQUVBQUlBQVFBQWdBQmdBQVFBQUlBQVlBQVFBQUlBQUdBQUVBQUlBQUVnQUJBQUNBQUVBQUNRQUFnQUJBQUNBQUJJQUFRQUFnQUJJQUFFQUFJQUFRQUFrQUFDQUFCNEhjYkFnQUJJQUFFZ0FBQUFZQUFFQUFDUUFBZ0FFQUFDQUFCSUFBUUFBZ0FCSUFBRUFBSUFBUUFBa0FBQ0FBRUFBSUFBU0FBQkFBQ0FBR0FBQkFBQWdBQmdBQkFBQWdBQVlBQVFBQWdBQVNBQUVBQUlBQVFBQWdBQkFBQ1FBQUlBQVFBQWdBQklBQUVBQUlBQVlBQUVBQUNBQUdBQUVBQUNBQUJnQUJBQUNBQUJJQUFRQUFnQUJBQUFrQUFJQUFRQUFnQUFTQUFFQUFJQUFTQUFCQUFBZ0FFQUFKQUFBZ0FBWUFBQUFFZ0FBU0FBRUFBSUFBUUFBSkFBQ0FBRUFBSUFBRWdBQkFBQ0FBRWdBQVFBQWdBQkFBQ1FBQUlBQVFBQWdBQklBQUVBQUlBQVlBQUVBQUNBQUdBQUVBQStHc3ZBQkFBQ0FBQklBQVFBQWdBQklBQUVBQUlBQVFBQWtBQUNBQUVBQUlBQVNBQUJBQUNBQUdBQUJBQUFnQUJnQUJBQUFnQUFZQUFRQUFnQUFTQUFFQUFJQUFRQUFKQUFBZ0FFQUFJQUFFZ0FBUUFBZ0FFZ0FBUUFBSUFBWUFBUUFBSUFBR0FBRUFBSUFBRWdBQkFBQ0FBRUFBQ1FBQWdBQkFBQ0FBQklBQVFBQWdBQklBQUVBQUlBQVFBQWtBQUNBQUVBQUlBQVNBQUJBQUNBQUVnQUFRQUFnQUJnQUFRQUFJQUFZQUFRQUFJQUFHQUFFQUFJQUFFZ0FCQUFDQUFFQUFDUUFBZ0FCQUFDQUFCSUFBUUFBZ0FCSUFBRUFBSUFBUUFBa0FBQ0FBQkFBS0FyOTJQVHhqUTBjRit1Yi9IMnArenYvYkQ4cnNOQVFBQUNBQUFFQUFBZ0FBQUFBUUFBQ0FBQUFBQkFBQUlBQUJBQUFBQUFnQUFFQUFBZ0FBQUFBUUFBQ0FBQUFBQkFBQUlBQUJBQUFBQUFnQUFFQUFBSUFBQUFBRUFBQWdBQUVBQUFBQUNBQUFRQUFDQUFBQUFCQUFBSUFBQUFBRUFBQWdBQUVBQUFBQUNBQUFRQUFDQUFBQUFCQUFBSUFBQVFBQUFBQUlBQUJBQUFJQUFBQUFFQUFBZ0FBQUFBUUFBQ0FBQVFBQUFBQUlBQUJBQUFJQUFBQUFFQUFBZ0FBQUFBUUFBQ0FBQVFBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQkFBQUFBQWdBQUVBQUFnQUFBQUFRQUFDQUFBQUFCQUFBSUFBQkFBQUFBQWdBQUVBQUFnQUFBQUFIZ2h3QUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBRUFBQWdBQUFBQVFBQUNBQUFBQUJBQUFJQUFCQUFBQUFBZ0FBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFBUUFBQ0FBQUFBQkFBQUlBQUFBQUVBQUFnQUFFQUFBQUFDQUFENDNpdEZqekRLdTRCS3ZnQUFBQUJKUlU1RXJrSmdnZz09IiwgInNpemVzIjogIjUxMng1MTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkifV19">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAADnUlEQVR42u3dMUprQRSA4azB0tpGrVLZBCFgFyzstNEliDtIa+kS4hasXIbLcBWRCVyMiJjI9d6Zc77iB3lKHl7mgznkvLzJweHRWsraxEMQABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgBBOz492eRZAJCu+Wy6fnu+3lS+9kwASNPN5dn6/eXuS+XPPBsAwvd4f/Ht8HeV73lGAIS976+Wix8Pf1f5GXMBAOEOf7nr/3b4u8rPQgBAmPv+Pod/G4G5AIBww+6+QQBAk+1y39+18lqeKQDN3Pdfn656O/xd5TXNBQCEGnb/MhdAAEDY+765AIAme7g9H+zwd5W/07MHINSwazgGwH3fXABAK5ucYx/+bQQ2SgEIN+wajgFoZpOzlmyUAjDaJmct2SgFINywazgGoJlNzpoQmAsACDfsGo4BCPvmljfNAAi3yVlLNkoBCDfsGo4BcN83FwDQ0iZnLdkoTQ4g4rBrOAbAfd9cAEArm5w2SgEw7BqOAbDJaaMUAJucNkoBMOwajgFIv8lpoxQAw67hGABvbnnTDACbnDZKATDsGo4BcN83FwBgk9NGaXoAhl3DcUoA7vvmgrQAbHLaKE0LwLBrOE4LwCanjdKUAGxy2ihNC8CwazhOC8Amp43StAAMu4bjtADc971plhKATU4bpWkBGHYNx2kBuO9r7LlgdAB95TANf3D7yhDcQw7lsPkXYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBbAMrn4vf5kSHb1fT/JAAAwOAf9FTT5x8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAbBaLqpoPpv+2+9YXruW3xMACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQDpsw8gTxVPEq1NhwAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAADnUlEQVR42u3dMUprQRSA4azB0tpGrVLZBCFgFyzstNEliDtIa+kS4hasXIbLcBWRCVyMiJjI9d6Zc77iB3lKHl7mgznkvLzJweHRWsraxEMQABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgASABIAEgBBOz492eRZAJCu+Wy6fnu+3lS+9kwASNPN5dn6/eXuS+XPPBsAwvd4f/Ht8HeV73lGAIS976+Wix8Pf1f5GXMBAOEOf7nr/3b4u8rPQgBAmPv+Pod/G4G5AIBww+6+QQBAk+1y39+18lqeKQDN3Pdfn656O/xd5TXNBQCEGnb/MhdAAEDY+765AIAme7g9H+zwd5W/07MHINSwazgGwH3fXABAK5ucYx/+bQQ2SgEIN+wajgFoZpOzlmyUAjDaJmct2SgFINywazgGoJlNzpoQmAsACDfsGo4BCPvmljfNAAi3yVlLNkoBCDfsGo4BcN83FwDQ0iZnLdkoTQ4g4rBrOAbAfd9cAEArm5w2SgEw7BqOAbDJaaMUAJucNkoBMOwajgFIv8lpoxQAw67hGABvbnnTDACbnDZKATDsGo4BcN83FwBgk9NGaXoAhl3DcUoA7vvmgrQAbHLaKE0LwLBrOE4LwCanjdKUAGxy2ihNC8CwazhOC8Amp43StAAMu4bjtADc971plhKATU4bpWkBGHYNx2kBuO9r7LlgdAB95TANf3D7yhDcQw7lsPkXYQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEBbAMrn4vf5kSHb1fT/JAAAwOAf9FTT5x8BAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACEAbBaLqpoPpv+2+9YXruW3xMACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQAJAAkACQDpsw8gTxVPEq1NhwAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#121a24; --card:#1b2634; --card2:#212e3f; --line:#2b394b;
+  --tx:#e8edf3; --mu:#95a4b7; --ac:#e9b35f; --ac-ink:#201605;
+  --bad:#e8837a; --ok:#7ed3a2;
+  color-scheme: dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none !important}
+body{
+  margin:0;background:var(--bg);color:var(--tx);
+  font:16px/1.9 "IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  padding:env(safe-area-inset-top) 16px calc(96px + env(safe-area-inset-bottom));
+}
+main{max-width:620px;margin:auto}
+h1{font-size:25px;line-height:1.5}
+h2{font-size:17px;margin:22px 0 8px}
+h3{font-size:15px}
+p{color:var(--mu);margin:4px 0}
+small{color:var(--mu);display:block;font-size:12.5px;line-height:1.75}
+a{color:var(--ac)}
+button{font:inherit;min-height:48px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card2);color:var(--tx);padding:8px 14px;cursor:pointer;transition:.15s}
+button:hover{border-color:var(--mu)}
+button:disabled{opacity:.45;cursor:default}
+button.p{background:var(--ac);color:var(--ac-ink);border:0;font-weight:600;width:100%;margin:8px 0}
+button.danger{color:var(--bad);border-color:rgba(232,131,122,.4)}
+button.sm{min-height:40px;padding:6px 12px;font-size:14px}
+input,select{font:inherit;min-height:48px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);color:var(--tx);padding:8px 14px;width:100%}
+input:not([type=checkbox]),select{margin:5px 0}
+input:focus,select:focus{outline:2px solid var(--ac);outline-offset:1px}
+label.c{display:inline-flex;gap:7px;align-items:center;margin-inline-end:12px;min-height:42px;font-size:14px}
+input[type=checkbox]{width:20px;height:20px;min-height:0;accent-color:var(--ac)}
+input[type=time]{direction:ltr;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.note{background:rgba(233,179,95,.08);border:1px solid rgba(233,179,95,.28);border-radius:14px;
+  padding:12px 14px;font-size:13.5px;line-height:1.8;color:#f0e3cb;margin:10px 0}
+.note b{color:var(--ac)}
+.banner{background:rgba(232,131,122,.1);border:1px solid rgba(232,131,122,.35);color:#f6c9c4;
+  border-radius:14px;padding:12px 14px;margin:10px 0;font-size:14px}
+.banner.ok{background:rgba(126,211,162,.1);border-color:rgba(126,211,162,.32);color:#cdeedb}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.g{flex:1;min-width:0}
+
+/* top */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 0 6px}
+.logo{font-size:24px;font-weight:700;line-height:1.2}
+.tag{font-size:12.5px;color:var(--mu)}
+.chip{font-size:12px;color:var(--mu);border:1px solid var(--line);border-radius:999px;
+  padding:3px 10px;max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* devices */
+.count{font-size:38px;font-weight:700;color:var(--ac);line-height:1.1}
+.dev{border-bottom:1px solid var(--line);padding:14px 0}
+.dev:last-child{border-bottom:0}
+.dev .ic{flex:none;width:34px;display:flex;align-items:center;justify-content:center;color:var(--ac)}
+.svg-ic{display:block}
+nav .i{display:flex;align-items:center;justify-content:center}
+.dev .nm{font-size:16px;font-weight:600}
+.dev.blocked .nm{color:var(--ac)}
+.dev .st{font-size:12.5px;color:var(--mu)}
+.dev .st.warn{color:var(--ac)}
+.dev .st.bad{color:var(--bad)}
+.dev details{margin-top:10px}
+.dev summary{cursor:pointer;font-size:13.5px;color:var(--mu);list-style:none;padding:6px 0}
+.dev summary::-webkit-details-marker{display:none}
+.dev summary::after{content:" ▾";font-size:11px}
+.panel{background:var(--card2);border-radius:14px;padding:12px;margin-top:6px}
+.panel .lbl,.lbl{font-size:13px;color:var(--mu);margin:10px 0 2px;display:block}
+.days{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.day{min-height:38px;padding:6px 11px;border-radius:999px;font-size:13px;background:transparent;color:var(--mu)}
+.day.on{background:var(--ac);border-color:var(--ac);color:var(--ac-ink);font-weight:600}
+.empty{color:var(--mu);font-size:14px;padding:8px 0}
+
+/* nav */
+nav{position:fixed;bottom:0;inset-inline:0;display:flex;background:var(--card);
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:30}
+nav button{flex:1;border:0;border-radius:0;min-height:62px;background:transparent;font-size:13px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--mu)}
+nav button .i{font-size:19px;line-height:1}
+nav .on{color:var(--ac)}
+
+/* misc */
+.big{font-size:46px;color:var(--ac);text-align:center;font-weight:700;line-height:1.2}
+.clock{font-variant-numeric:tabular-nums;direction:ltr;display:inline-block}
+pre{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;
+  font:12.5px/1.6 ui-monospace,Consolas,monospace;overflow:auto;color:var(--mu);direction:ltr;text-align:left}
+#toast{position:fixed;bottom:calc(78px + env(safe-area-inset-bottom));inset-inline:16px;
+  background:var(--tx);color:var(--bg);border-radius:12px;padding:11px 14px;font-size:14.5px;
+  z-index:50;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+#toast.bad{background:#f4cfc9;color:#3a1210}
+.log-item{border-bottom:1px solid var(--line);padding:10px 0}
+.log-item:last-child{border-bottom:0}
+.log-item b{font-size:14.5px}
+
+</style>
+<style>
+  .pv{position:sticky;top:0;z-index:60;background:#1b2634;border-bottom:2px solid var(--ac);
+      padding:10px 16px;font-size:12.5px;line-height:1.75;color:#f0e3cb}
+  .pv b{color:var(--ac)}
+  .pv div{display:block}
+  body{padding-top:0}
+  .phone-card{margin:18px 16px 6px;max-width:620px;background:var(--card);border:1px solid var(--line);
+      border-radius:16px;padding:16px}
+  @media (min-width:660px){.phone-card{margin-inline:auto}}
+  .phone-card h3{font-size:15px;margin-bottom:6px}
+  .phone-card p{font-size:13.5px;line-height:1.9}
+  .demo-chip{display:inline-block;font-size:11.5px;color:var(--ac);border:1px solid rgba(233,179,95,.4);
+      border-radius:999px;padding:1px 9px;margin-inline-start:6px;vertical-align:middle}
+</style>
+</head>
+<body>
+
+<div class="pv" role="note">
+  <div><b>دي معاينة لشكل البرنامج بس</b></div>
+  <div>الصفحة دي مش بتوصل للراوتر</div>
+  <div>الراوتر بيرد جوه البيت بس</div>
+  <div>الأجهزة اللي تحت بيانات تجريبية مش أجهزة بيتك</div>
+  <div>التحكم الحقيقي من نسخة الفون</div>
+</div>
+
+<main id="app"></main>
+
+<div class="phone-card">
+  <h3>النسخة اللي بتتحكم فعلاً</h3>
+  <p>الصفحة اللي انت فيها دي بتوريك شكل البرنامج بس ومش بتتكلم مع أي راوتر.</p>
+  <p>النسخة الحقيقية بتشتغل جوه الموبايل نفسه وتوصل لراوتر البيت وانت على واي فاي البيت.</p>
+  <p>تنزّل Pydroid 3 من جوجل بلاي</p>
+  <p>تفتح ملف bawab.py جواه وتشغله</p>
+  <p>تفتح في كروم العنوان http://127.0.0.1:8080</p>
+  <p>ملف البرنامج وورقة التعليمات موجودين في الشات عندك</p>
+</div>
+
+<nav id="nav"></nav>
+<div id="toast" role="status" hidden></div>
+
+<script>window.BAWAB_PREVIEW = true;</script>
+<script>
+/* بواب البيت — الواجهة. كل النداءات على السيرفر اللي على جهازك، مفيش أي سيرفر برّه. */
+
+const $ = (id) => document.getElementById(id);
+const DAYS = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
+const AR = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+const ar = (v) => String(v ?? '').replace(/\d/g, (d) => AR[+d]);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
+
+let S = { configured: false, devices: [], schedules: [], night: {}, groups: [], icons: [], log: [], quota: {}, router: {} };
+let tab = 'devs';
+let search = '';
+let filter = '';
+let busy = false;
+let openPanel = '';
+
+
+/* ---------- وضع المعاينة: صفحة على النت من غير راوتر وراها ---------- */
+const PREVIEW = window.BAWAB_PREVIEW === true;
+const PREVIEW_MSG = 'الصفحة دي معاينة للشكل بس ومش بتوصل للراوتر — التحكم الحقيقي من نسخة الفون';
+const DEMO_STATE = {
+  configured: true,
+  version: '3.0',
+  preview: true,
+  router: { ip: '192.168.1.1', username: 'admin', family: 'zte', model: 'ZXHN H168N V3.5' },
+  gateway: '192.168.1.1',
+  network: { ip: '192.168.1.7', home: true },
+  groups: ['الأولاد', 'الكبار', 'الضيوف', 'أجهزة البيت'],
+  icons: [],
+  night: { on: true, from: '23:00', to: '07:00' },
+  quiet: true,
+  quota: { size: 300, used: 213, day: 25 },
+  tests: [{ mbps: 42.6, mb: 5, seconds: 1.2, at: 1798580000 }],
+  log: [
+    { at: 1798580000, name: 'تابلت الأولاد', what: 'قفل مؤقت 30 دقيقة', mac: '' },
+    { at: 1798579000, name: 'تليفزيون الصالة', what: 'ميعاد قفل من 23:00 لـ 07:00', mac: '' },
+    { at: 1798578000, name: '', what: 'وضع الليل اتشغل من 23:00 لـ 07:00', mac: '' }
+  ],
+  devices: [
+    { mac: 'aa:bb:cc:dd:ee:01', ip: '192.168.1.11', name: 'تليفون ماما', icon: 'phone', group: 'الكبار', allowed: true, temp_until: null, temp_left: 0, plan: null, band: '2.4', online: true, blocked: false, window: '' },
+    { mac: 'aa:bb:cc:dd:ee:02', ip: '192.168.1.12', name: 'تابلت الأولاد', icon: 'phone', group: 'الأولاد', allowed: false, temp_until: null, temp_left: 1740, plan: { kind: 'day', start: '00:00', end: '23:59', days: [0,1,2,3,4,5,6] }, band: '5', online: true, blocked: false, window: '' },
+    { mac: 'aa:bb:cc:dd:ee:03', ip: '192.168.1.13', name: 'تليفزيون الصالة', icon: 'tv', group: 'أجهزة البيت', allowed: false, temp_until: null, temp_left: 0, plan: { kind: 'window', start: '23:00', end: '07:00', days: [0,1,2,3,4,5,6] }, band: 'lan', online: true, blocked: false, window: '23:00-07:00' },
+    { mac: 'aa:bb:cc:dd:ee:04', ip: '192.168.1.14', name: 'لابتوب الشغل', icon: 'laptop', group: '', allowed: false, temp_until: null, temp_left: 0, plan: null, band: '5', online: true, blocked: false, window: '' }
+  ],
+  schedules: [
+    { id: '1', mac: 'aa:bb:cc:dd:ee:03', name: 'تليفزيون الصالة', start: '23:00', end: '07:00', days: [0,1,2,3,4,5,6], always: false, mode: 'router' },
+    { id: '2', mac: 'aa:bb:cc:dd:ee:02', name: 'تابلت الأولاد', start: '00:00', end: '23:59', days: [0,1,2,3,4,5,6], always: true, mode: 'router' }
+  ],
+  error: null
+};
+
+/* ---------- plumbing ---------- */
+
+async function api(path, body) {
+  if (PREVIEW) {
+    if (path === '/api/state') return DEMO_STATE;
+    return { ok: false, message: PREVIEW_MSG };
+  }
+  try {
+    const res = await fetch(path, {
+      method: body === undefined ? 'GET' : 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    return await res.json();
+  } catch (err) {
+    return { ok: false, message: 'الاتصال بالبرنامج انقطع. حدّث الصفحة.' };
+  }
+}
+
+function toast(text, bad) {
+  const el = $('toast');
+  el.textContent = text;
+  el.className = bad ? 'bad' : '';
+  el.hidden = false;
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => { el.hidden = true; }, 4200);
+}
+
+async function act(path, body, okText) {
+  if (PREVIEW) { toast(PREVIEW_MSG, true); return { ok: false }; }
+  if (busy) return;
+  busy = true;
+  const res = await api(path, body);
+  busy = false;
+  if (res.ok === false) { toast(res.message || 'مش قادر أعمل ده', true); return res; }
+  if (okText) toast(okText);
+  await load();
+  return res;
+}
+
+async function load() {
+  if (PREVIEW) { S = DEMO_STATE; render(); return; }
+  const next = await api('/api/state');
+  if (next && next.version) S = next;
+  if (S.error && S.error.code === 'setup') S.configured = false;
+  render();
+}
+
+
+/* ---------- icons (inline SVG: crisp on every device, no font needed) ---------- */
+const SVG = {
+  phone: '<rect x="7" y="2.5" width="10" height="19" rx="2.5"/><line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/>',
+  laptop: '<rect x="3" y="4.5" width="18" height="11" rx="1.5"/><line x1="2" y1="19" x2="22" y2="19"/>',
+  tv: '<rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><line x1="8" y1="20" x2="16" y2="20"/>',
+  game: '<path d="M7 8h10a4.5 4.5 0 0 1 4.4 5.4l-.6 3A2.5 2.5 0 0 1 16.4 17l-1-1.2H8.6L7.6 17a2.5 2.5 0 0 1-4.4-1.2l-.6-3A4.5 4.5 0 0 1 7 8z"/><line x1="7.5" y1="11" x2="7.5" y2="14"/><line x1="6" y1="12.5" x2="9" y2="12.5"/>',
+  printer: '<rect x="4" y="8.5" width="16" height="7.5" rx="1.5"/><rect x="7" y="3" width="10" height="5.5" rx="1"/><rect x="7" y="16" width="10" height="5" rx="1"/>',
+  camera: '<rect x="2.5" y="6.5" width="19" height="13" rx="2"/><circle cx="12" cy="13" r="3.6"/><line x1="8" y1="6.5" x2="9.5" y2="3.5"/>',
+  watch: '<circle cx="12" cy="12" r="5"/><line x1="9.5" y1="2.5" x2="14.5" y2="2.5"/><line x1="9.5" y1="21.5" x2="14.5" y2="21.5"/>',
+  plug: '<path d="M8 3v6M16 3v6"/><rect x="6" y="9" width="12" height="6" rx="2"/><line x1="12" y1="15" x2="12" y2="21"/>',
+  home: '<path d="M3.5 11 12 4l8.5 7"/><path d="M6 10v10h12V10"/>',
+  moon: '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
+  bolt: '<path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12z"/>',
+  tools: '<path d="M4 20l6-6"/><path d="M14.5 4.5a4.5 4.5 0 0 0 6 6L14 17l-3-3z"/>',
+  gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.4M12 18.6V21M4.2 7.5l2 1.2M17.8 15.3l2 1.2M4.2 16.5l2-1.2M17.8 8.7l2-1.2"/>',
+};
+function svg(name, size) {
+  return `<svg class="svg-ic" width="${size || 22}" height="${size || 22}" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"
+    aria-hidden="true">${SVG[name] || SVG.plug}</svg>`;
+}
+const ICON_KEYS = [['phone', 'موبايل'], ['laptop', 'لابتوب'], ['tv', 'تلفزيون'], ['game', 'جهاز ألعاب'],
+  ['printer', 'طابعة'], ['camera', 'كاميرا'], ['watch', 'ساعة'], ['plug', 'جهاز تاني']];
+
+/* ---------- helpers ---------- */
+
+function netText() {
+  const net = S.network || {};
+  if (!net.ip) return 'الموبايل مش على شبكة — اتأكد إنك على واي فاي البيت';
+  const ip = '<bdi dir="ltr">' + net.ip + '</bdi>';
+  if (!net.home) return 'انت مش على واي فاي البيت — عنوان الموبايل ' + ip + ' — والبرنامج مش هيوصل للراوتر كده';
+  return 'انت على شبكة البيت — عنوان الموبايل ' + ip;
+}
+const netLine = () => '';
+
+const nameOf = (d) => d.name || 'جهاز من غير اسم';
+const iconKey = (d) => d.icon || guessIcon(d.name || '');
+function guessIcon(name) {
+  const n = (name || '').toLowerCase();
+  if (/tv|تلفزيون|شاشة|screen/.test(n)) return 'tv';
+  if (/lap|pc|desk|كمبيوتر|لاب/.test(n)) return 'laptop';
+  if (/phone|android|galaxy|redmi|iphone|موبايل|تليفون|تابلت|tablet|ipad/.test(n)) return 'phone';
+  if (/play|station|xbox|game|بلاي/.test(n)) return 'game';
+  if (/print|طابع/.test(n)) return 'printer';
+  if (/cam|كاميرا/.test(n)) return 'camera';
+  if (/watch|ساعة/.test(n)) return 'watch';
+  return 'plug';
+}
+const iconOf = (d) => svg(iconKey(d), 26);
+
+function scheduleOf(mac) {
+  return (S.schedules || []).find((r) => r.mac === mac);
+}
+
+function statusLines(d) {
+  const out = [];
+  if (d.temp_left > 0) out.push(`<span class="st warn">مقفول مؤقت · فاضل <span class="clock">${ar(Math.ceil(d.temp_left / 60))}</span> دقيقة</span>`);
+  else if (d.blocked) out.push('<span class="st bad">النت مقفول عليه</span>');
+  else if (d.window) out.push(`<span class="st warn">مقفول <span class="clock">${d.window}</span></span>`);
+  else out.push(d.online ? '<span class="st">متصل دلوقتي</span>' : '<span class="st">مش متصل</span>');
+  return out.join('');
+}
+
+function quotaLine() {
+  const q = S.quota || {};
+  if (!q.size || !q.day) return '';
+  const now = new Date();
+  let end = new Date(now.getFullYear(), now.getMonth(), q.day);
+  if (end <= now) end = new Date(now.getFullYear(), now.getMonth() + 1, q.day);
+  const daysLeft = Math.max(1, Math.ceil((end - now) / 86400000));
+  const left = Math.max(0, q.size - (q.used || 0));
+  return `<div class="card" style="margin-top:10px">
+    <b>فاضل ${ar(Math.round(left))} جيجا</b>
+    <small>فاضل ${ar(daysLeft)} يوم على التجديد · ينفع ${ar(Math.floor(left / daysLeft))} جيجا في اليوم</small></div>`;
+}
+
+/* ---------- screens ---------- */
+
+const V = {};
+
+V.setup = () => `
+  <div class="top"><div><div class="logo">بواب البيت</div>
+    <div class="tag">تحكم في نت البيت من غير ما تفتح صفحة الراوتر</div></div></div>
+
+  <div class="card" style="margin-top:8px">
+    <h1>اربط البرنامج بالراوتر</h1>
+    <p>البيانات دي مكتوبة على اللزقة اللي ورا الراوتر، أو اللي انت غيّرتها بنفسك.</p>
+
+    <label class="lbl">عنوان الراوتر</label>
+    <input id="h" dir="ltr" value="${esc((S.router.ip || '192.168.1.1').replace(/^https?:\/\//, ''))}" placeholder="192.168.1.1">
+    <label class="lbl">اسم المستخدم</label>
+    <input id="u" dir="ltr" value="${esc(S.router.username || 'admin')}" placeholder="admin">
+    <label class="lbl">كلمة السر</label>
+    <input id="pw" type="password" dir="ltr" placeholder="كلمة سر الراوتر">
+
+    <label class="lbl">نوع الراوتر</label>
+    <select id="fam">
+      <option value="">اعرف النوع لوحده</option>
+      <option value="zte">ZTE ZXHN (مدعوم)</option>
+      <option value="huawei">Huawei (لسه مش مدعوم)</option>
+      <option value="tplink">TP-Link (لسه مش مدعوم)</option>
+      <option value="dlink">D-Link (لسه مش مدعوم)</option>
+    </select>
+    ${netLine()}
+
+    <div class="note">
+      <b>بياناتك تفضل معاك.</b> اسم المستخدم وكلمة السر بيتحفظوا على الجهاز ده بس،
+      في ملف جنب البرنامج. مش بيتبعتوا لأي سيرفر ولا لأي حد، والبرنامج بيتكلم مع
+      الراوتر اللي في بيتك وبس — مفيش أي حاجة بتطلع على النت.
+    </div>
+
+    <div class="note" id="netnote">${netText()}</div>
+
+    <button class="p" data-a="connect">اتصل بالراوتر</button>
+    <p id="res" role="status"></p>
+
+    <div style="border-top:1px solid var(--line);margin-top:14px;padding-top:14px">
+      <button data-a="scan">اعرض الأجهزة اللي على الشبكة</button>
+      <p>من غير بيانات الراوتر، البرنامج بيقرأ من الشبكة اللي الكمبيوتر عليها.</p>
+      <div id="scanlist"></div>
+    </div>
+
+    <div id="diagbox" hidden style="border-top:1px solid var(--line);margin-top:14px;padding-top:14px">
+      <button data-a="diag">اعمل تشخيص للراوتر</button>
+      <p>بيقرأ الصفحة الأولى من الراوتر من غير كلمة سر ويقول نوعه.</p>
+      <pre id="diagout" hidden></pre>
+    </div>
+  </div>`;
+
+V.devs = () => {
+  const devices = visible();
+  const all = S.devices || [];
+  const online = all.filter((d) => d.online).length;
+  const locked = all.filter((d) => d.blocked || d.window || d.temp_left > 0).length;
+
+  return `
+  <div class="top">
+    <div><div class="logo">بواب البيت</div><div class="tag">${esc(S.router.model || '')}</div></div>
+    <button class="sm" data-a="refresh">تحديث</button>
+  </div>
+
+  ${(S.network && !S.network.home) ? `<div class="banner">الموبايل مش على واي فاي البيت — القفل مش هيشتغل غير وانت على شبكة البيت.</div>` : ''}
+  ${S.error ? `<div class="banner">${esc(S.error.message)}</div>` : ''}
+
+  <div class="card" style="margin-top:6px">
+    <div class="row">
+      <div class="g"><div class="count">${ar(all.length)}</div><small>جهاز على الشبكة</small></div>
+      <div style="text-align:left"><small>${ar(online)} متصل دلوقتي</small><small>${ar(locked)} عليه قفل</small></div>
+    </div>
+  </div>
+
+  ${quotaLine()}
+
+  <input id="q" placeholder="دور على جهاز" value="${esc(search)}">
+  <select id="fl">
+    <option value="">كل الأجهزة</option>
+    <option value="b" ${filter === 'b' ? 'selected' : ''}>المقفول عليهم</option>
+    ${(S.groups || []).map((g) => `<option ${filter === g ? 'selected' : ''}>${esc(g)}</option>`).join('')}
+  </select>
+
+  <details style="margin:8px 0">
+    <summary style="cursor:pointer;color:var(--mu);font-size:14px">تحكم في مجموعة كاملة</summary>
+    ${(S.groups || []).map((g) => `
+      <div class="row" style="padding:8px 0;border-bottom:1px solid var(--line)">
+        <b class="g">${esc(g)}</b>
+        <button class="sm" data-a="grp" data-v="1" data-g="${esc(g)}">اقفل</button>
+        <button class="sm" data-a="grp" data-v="" data-g="${esc(g)}">افتح</button>
+      </div>`).join('')}
+  </details>
+
+  <div id="list">${devices.map(deviceCard).join('') || '<p class="empty">مفيش أجهزة ظاهرة.</p>'}</div>`;
+};
+
+function deviceCard(d) {
+  const plan = d.plan || null;
+  const open = openPanel === d.mac;
+  const isLocked = d.blocked || d.temp_left > 0 || !!d.window;
+  return `
+  <div class="dev ${isLocked ? 'blocked' : ''}" data-m="${esc(d.mac)}">
+    <div class="row">
+      <span class="ic">${iconOf(d)}</span>
+      <div class="g">
+        <div class="nm">${esc(nameOf(d))}</div>
+        ${statusLines(d)}
+        <small dir="ltr" style="text-align:right">${esc(d.ip || '—')} · ${esc(d.mac)}</small>
+        ${d.allowed ? '<small class="st warn">مسموح له دايماً (وضع الليل مش بيقفله)</small>' : ''}
+        ${plan ? `<small>ميعاد: <span class="clock">${plan.kind === 'day' ? 'طول اليوم' : plan.start + '-' + plan.end}</span></small>` : ''}
+      </div>
+      <button class="sm ${isLocked ? '' : 'danger'}" data-a="blk" data-m="${esc(d.mac)}">
+        ${isLocked ? 'رجع النت' : 'اقفل النت'}
+      </button>
+    </div>
+
+    <details ${open ? 'open' : ''} data-panel="${esc(d.mac)}">
+      <summary>الاسم والمواعيد</summary>
+      <div class="panel">
+        <div class="row">
+          <button class="sm" data-a="tmp" data-v="30" data-m="${esc(d.mac)}">اقفله نص ساعة</button>
+          <button class="sm" data-a="tmp" data-v="60" data-m="${esc(d.mac)}">اقفله ساعة</button>
+          ${d.temp_left > 0 ? `<button class="sm" data-a="tmpclear" data-m="${esc(d.mac)}">الغي المؤقت</button>` : ''}
+        </div>
+        <p style="margin-top:6px">القفل المؤقت بيفضل شغال طول ما البرنامج مفتوح على الكمبيوتر.
+        لو قفلته، الجهاز بيفضل مقفول لحد ما تفتح البرنامج تاني.</p>
+
+        <div class="lbl">وقت على النت بالدقايق</div>
+        <div class="row">
+          <input id="lim-${esc(d.mac)}" type="number" inputmode="numeric" min="1" max="1440" value="60" style="max-width:120px">
+          <button class="sm" data-a="timed" data-m="${esc(d.mac)}">ابدأ الوقت</button>
+        </div>
+
+        <div class="lbl">الميعاد اليومي (الراوتر بينفّذه لوحده)</div>
+        <div class="days">${DAYS.map((n, i) => `
+          <button class="day ${!plan || plan.kind === 'day' || (plan.days || []).includes(i) ? 'on' : ''}"
+                  data-a="day" data-i="${i}" data-m="${esc(d.mac)}">${n}</button>`).join('')}</div>
+        <div class="row">
+          <div class="g"><small>النت يقفل</small><input type="time" id="from-${esc(d.mac)}" value="${plan && plan.start ? plan.start : '22:00'}"></div>
+          <div class="g"><small>النت يرجع</small><input type="time" id="to-${esc(d.mac)}" value="${plan && plan.end ? plan.end : '06:00'}"></div>
+        </div>
+        <div class="row" style="margin-top:8px">
+          <button class="sm" data-a="plansave" data-m="${esc(d.mac)}">احفظ الميعاد</button>
+          <button class="sm" data-a="planclear" data-m="${esc(d.mac)}">امسح الميعاد</button>
+        </div>
+
+        <div class="lbl">المجموعة</div>
+        <select data-a="group" data-m="${esc(d.mac)}">
+          <option value="">من غير مجموعة</option>
+          ${(S.groups || []).map((g) => `<option ${d.group === g ? 'selected' : ''}>${esc(g)}</option>`).join('')}
+        </select>
+
+        <div class="lbl">الأيقونة</div>
+        <select data-a="icon" data-m="${esc(d.mac)}">
+          <option value="">تلقائي</option>
+          ${ICON_KEYS.map(([k, n]) => `<option value="${k}" ${d.icon === k ? 'selected' : ''}>${n}</option>`).join('')}
+        </select>
+
+        <div class="lbl">الاسم</div>
+        <input data-a="name" data-m="${esc(d.mac)}" value="${esc(d.name || '')}" placeholder="مثال: تليفون ماما">
+
+        <label class="c" style="margin-top:10px">
+          <input type="checkbox" data-a="allow" data-m="${esc(d.mac)}" ${d.allowed ? 'checked' : ''}>
+          مسموح له دايماً (وضع الليل ما يقفلهوش)
+        </label>
+      </div>
+    </details>
+  </div>`;
+}
+
+V.night = () => {
+  const night = S.night || {};
+  return `
+  <div class="top"><div class="logo">وضع الليل</div></div>
+  <div class="card">
+    <p>بيقفل النت على كل الأجهزة في وقت محدد، إلا اللي معلم عليه «مسموح له دايماً».</p>
+    <div class="note"><b>الراوتر هو اللي بينفّذ ده لوحده</b> — يعني بيشتغل حتى لو الكمبيوتر مطفّي والبرنامج مقفول.</div>
+    <div class="row">
+      <div class="g"><small>يبدأ</small><input id="nf" type="time" value="${night.from || '23:00'}"></div>
+      <div class="g"><small>يخلص</small><input id="nt" type="time" value="${night.to || '07:00'}"></div>
+    </div>
+    <button class="p" data-a="night">${night.on ? 'اقفل وضع الليل' : 'شغّل وضع الليل'}</button>
+    <p>${night.on ? 'وضع الليل شغال دلوقتي.' : 'وضع الليل مقفول.'}</p>
+  </div>
+
+  <h2>المسموح لهم دايماً</h2>
+  <div class="card">
+    ${(S.devices || []).length ? (S.devices || []).map((d) => `
+      <label class="c" style="display:flex">
+        <input type="checkbox" data-a="allow" data-m="${esc(d.mac)}" ${d.allowed ? 'checked' : ''}>
+        <span style="display:inline-flex;vertical-align:middle;margin-inline-end:6px">${iconOf(d)}</span> ${esc(nameOf(d))}
+      </label>`).join('') : '<p class="empty">لسه مفيش أجهزة.</p>'}
+    <p style="margin-top:8px">علّم على موبايلك انت الأول عشان وضع الليل ما يقفلهوش.</p>
+  </div>
+
+  <h2>الوضع الهادي</h2>
+  <div class="card">
+    <p>ينبهك بس لما جهاز جديد يدخل الشبكة، من غير أي إشعارات تانية.</p>
+    <button data-a="quiet">${S.quiet ? 'اقفل التنبيه' : 'شغّل التنبيه'}</button>
+  </div>`;
+};
+
+V.speed = () => {
+  const tests = (S.tests || []);
+  return `
+  <div class="top"><div class="logo">سرعة النت</div></div>
+  <div class="card">
+    <div class="big" id="spd">${tests.length ? ar(tests[0].mbps) : '—'}</div>
+    <p style="text-align:center">ميجابت في الثانية</p>
+    <p id="spdout"></p>
+    <button class="p" data-a="speed">ابدأ القياس</button>
+    <p>القياس بيسحب حوالي ٥ ميجا من الباقة، وبيقس سرعة الكمبيوتر ده على الشبكة.</p>
+  </div>
+  ${tests.length ? `<h2>آخر القياسات</h2><div class="card">${tests.map((t) => `
+    <div class="log-item"><b>${ar(t.mbps)} ميجابت</b>
+      <small>${new Date(t.at * 1000).toLocaleString('ar-EG')} · ${ar(t.mb)} ميجا في ${ar(t.seconds)} ثانية</small></div>`).join('')}</div>` : ''}`;
+};
+
+V.tools = () => {
+  const q = S.quota || {};
+  return `
+  <div class="top"><div class="logo">أدوات البيت</div></div>
+
+  <h2>عداد الباقة</h2>
+  <div class="card">
+    <label class="lbl">حجم الباقة بالجيجا</label>
+    <input id="qs" type="number" inputmode="numeric" placeholder="مثال: 300" value="${q.size || ''}">
+    <label class="lbl">استهلكت كام جيجا</label>
+    <input id="qu" type="number" inputmode="numeric" placeholder="مثال: 213" value="${q.used ?? ''}">
+    <label class="lbl">يوم التجديد في الشهر (1-28)</label>
+    <input id="qd" type="number" inputmode="numeric" placeholder="مثال: 25" value="${q.day || ''}">
+    <button class="p" data-a="quota">احسب</button>
+    ${quotaLine()}
+  </div>
+
+  <h2>باسورد واي فاي قوي</h2>
+  <div class="card">
+    <input id="gen" dir="ltr" readonly placeholder="دوس اعمل باسورد">
+    <div class="row"><button data-a="gen">اعمل باسورد</button>
+      <button data-a="copy">انسخه</button></div>
+    <p>غيّره من صفحة الراوتر بعد ما تنسخه.</p>
+  </div>
+
+  <h2>نسخة احتياطية</h2>
+  <div class="card">
+    <p>الأسماء والمجموعات والمواعيد — من غير كلمة سر الراوتر.</p>
+    <button data-a="exp">نزّل النسخة</button>
+    <label class="lbl">رجّع نسخة قديمة</label>
+    <input id="imp" type="file" accept="application/json" style="padding:10px">
+  </div>
+
+  <h2>السجل</h2>
+  <div class="card">
+    ${(S.log || []).length ? S.log.map((l) => `
+      <div class="log-item"><b>${esc(l.name || l.mac || 'البرنامج')}</b>
+        <small>${esc(l.what)}</small>
+        <small>${new Date(l.at * 1000).toLocaleString('ar-EG')}</small></div>`).join('')
+      : '<p class="empty">لسه مفيش حاجة حصلت.</p>'}
+  </div>
+
+  <h2>مسح البيانات</h2>
+  <div class="card">
+    <button class="danger" data-a="forget">امسح بيانات الراوتر من الجهاز</button>
+  </div>`;
+};
+
+/* ---------- render ---------- */
+
+function visible() {
+  const list = (S.devices || []).filter((d) => {
+    const hay = (nameOf(d) + ' ' + d.ip + ' ' + d.mac).toLowerCase();
+    if (search && !hay.includes(search.toLowerCase())) return false;
+    if (filter === 'b') return d.blocked || d.window || d.temp_left > 0;
+    if (filter) return d.group === filter;
+    return true;
+  });
+  return list;
+}
+
+function render() {
+  const nav = [['devs', 'الأجهزة', 'home'], ['night', 'الليل', 'moon'], ['speed', 'السرعة', 'bolt'], ['tools', 'أدوات', 'tools'], ['setup', 'الإعداد', 'gear']];
+  $('nav').innerHTML = nav.map(([k, n, i]) => `
+    <button data-t="${k}" class="${tab === k ? 'on' : ''}"><span class="i">${svg(i, 20)}</span>${n}</button>`).join('');
+  if (!S.configured && tab === 'devs') tab = 'setup';
+  $('app').innerHTML = V[tab] ? V[tab]() : V.devs();
+  if (location.hash.slice(1) !== tab) history.replaceState(null, '', '#' + tab);
+}
+
+/* ---------- events ---------- */
+
+document.addEventListener('click', async (event) => {
+  const tabBtn = event.target.closest('button[data-t]');
+  if (tabBtn) { tab = tabBtn.dataset.t; render(); return; }
+
+  const b = event.target.closest('button[data-a]');
+  if (!b) return;
+  const a = b.dataset.a;
+  const mac = b.dataset.m || '';
+
+  if (a === 'connect') {
+    const host = ($('h').value || '').trim().replace(/\/+$/, '');
+    b.disabled = true; b.textContent = 'بجرّب الدخول…';
+    const res = await api('/api/setup', { router_ip: host || '192.168.1.1', username: $('u').value.trim(), password: $('pw').value, family: ($('fam') || {}).value || '' });
+    b.disabled = false; b.textContent = 'اتصل بالراوتر';
+    if (res.ok) { toast('تم الاتصال بالراوتر'); $('pw').value = ''; await load(); tab = 'devs'; render(); }
+    else { $('res').textContent = res.message || 'مش قادر أدخل على الراوتر'; $('diagbox').hidden = res.code !== 'unsupported'; }
+    return;
+  }
+  if (a === 'scan') {
+    b.disabled = true; b.textContent = 'بفحص الشبكة…';
+    const res = await api('/api/scan', { ping: true });
+    b.disabled = false; b.textContent = 'اعرض الأجهزة اللي على الشبكة';
+    const list = (res.devices || []);
+    $('scanlist').innerHTML = list.length
+      ? `<p style="margin-top:10px">${ar(list.length)} جهاز ظاهر:</p>` + list.map((d) => `
+        <div class="row" style="border-bottom:1px solid var(--line);padding:8px 0">
+          <span class="g">${esc(d.name || 'جهاز من غير اسم')}</span>
+          <small dir="ltr">${esc(d.ip)} · ${esc(d.mac)}</small></div>`).join('')
+      : '<p class="empty">مفيش أجهزة ظاهرة.</p>';
+    return;
+  }
+  if (a === 'diag') {
+    const out = $('diagout'); out.hidden = false; out.textContent = 'بقرأ…';
+    out.textContent = JSON.stringify(await api('/api/diagnose', { router_ip: ($('h').value || '192.168.1.1') }), null, 2);
+    return;
+  }
+  if (a === 'refresh') { await load(); toast('تم التحديث'); return; }
+
+  if (a === 'blk') {
+    const d = (S.devices || []).find((x) => x.mac === mac);
+    const locked = d && (d.blocked || d.temp_left > 0 || d.window);
+    await act('/api/plan', { mac, kind: locked ? 'none' : 'day' }, locked ? 'رجع النت' : 'اتقفل النت');
+    return;
+  }
+  if (a === 'tmp') { await act('/api/temp', { mac, minutes: +b.dataset.v }); return; }
+  if (a === 'tmpclear') { await act('/api/temp/clear', { mac }, 'اتلغى القفل المؤقت'); return; }
+  if (a === 'timed') {
+    const field = $('lim-' + mac);
+    const mins = +(field ? field.value : 60);
+    if (!(mins >= 1 && mins <= 1440)) { toast('اكتب دقايق من ١ لـ ١٤٤٠', true); return; }
+    await act('/api/temp', { mac, minutes: mins }, 'ابدأ الوقت');
+    return;
+  }
+  if (a === 'plansave') {
+    const days = [...document.querySelectorAll(`button.day.on[data-m="${mac}"]`)].map((el) => +el.dataset.i);
+    const from = ($('from-' + mac) || {}).value;
+    const to = ($('to-' + mac) || {}).value;
+    if (!days.length) { toast('اختار يوم واحد على الأقل', true); return; }
+    if (!from || !to || from === to) { toast('اختار وقتين مختلفين', true); return; }
+    const res = await act('/api/plan', { mac, kind: 'window', start: from, end: to, days }, 'الميعاد اتحفظ في الراوتر');
+    if (res && res.ok) openPanel = '';
+    return;
+  }
+  if (a === 'planclear') { await act('/api/plan', { mac, kind: 'none' }, 'اتمسح الميعاد'); return; }
+  if (a === 'day') {
+    const days = document.querySelectorAll(`button.day[data-m="${mac}"]`);
+    const on = document.querySelectorAll(`button.day.on[data-m="${mac}"]`).length;
+    if (b.classList.contains('on')) {
+      if (on > 1) b.classList.remove('on');
+    } else {
+      if (on >= days.length) days.forEach((el) => el.classList.remove('on'));
+      b.classList.add('on');
+    }
+    return;
+  }
+  if (a === 'grp') { await act('/api/group', { group: b.dataset.g, off: !!b.dataset.v }); return; }
+  if (a === 'night') {
+    const on = !(S.night || {}).on;
+    await act('/api/night', { on, from: $('nf').value, to: $('nt').value }, on ? 'وضع الليل اتشغل' : 'وضع الليل اتقفل');
+    return;
+  }
+  if (a === 'quiet') { await act('/api/quiet', { on: !S.quiet }, S.quiet ? 'التنبيه اتقفل' : 'التنبيه اتشغل'); return; }
+  if (a === 'quota') {
+    const size = +$('qs').value, used = +$('qu').value, day = +$('qd').value;
+    if (!(size > 0 && used >= 0 && day >= 1 && day <= 28)) { toast('اكتب الحجم والاستهلاك ويوم من ١ لـ ٢٨', true); return; }
+    await act('/api/quota', { size, used, day }, 'اتحفظ');
+    return;
+  }
+  if (a === 'speed') {
+    b.disabled = true; b.textContent = 'بجرب…'; $('spd').textContent = '…';
+    const res = await api('/api/speedtest', {});
+    b.disabled = false; b.textContent = 'ابدأ القياس';
+    if (res.ok) { $('spd').textContent = ar(res.result.mbps); $('spdout').textContent = `${ar(res.result.mb)} ميجا في ${ar(res.result.seconds)} ثانية`; await load(); }
+    else toast(res.message || 'القياس فشل', true);
+    return;
+  }
+  if (a === 'gen') {
+    const chars = 'abcdefghjkmnpqrstuvwxyzABCDEFGHJKMNPQRSTUVWXYZ23456789';
+    const buf = new Uint32Array(16);
+    crypto.getRandomValues(buf);
+    $('gen').value = [...buf].map((x) => chars[x % chars.length]).join('');
+    return;
+  }
+  if (a === 'copy') {
+    const field = $('gen');
+    if (!field.value) { toast('اعمل باسورد الأول', true); return; }
+    try { await navigator.clipboard.writeText(field.value); toast('اتنسخ'); }
+    catch { field.select(); toast('انسخه بإيدك'); }
+    return;
+  }
+  if (a === 'exp') {
+    const res = await api('/api/backup');
+    const blob = new Blob([JSON.stringify(res.backup, null, 2)], { type: 'application/json' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = 'bawab-backup.json';
+    link.click();
+    return;
+  }
+  if (a === 'forget') {
+    if (!b.dataset.ok) { b.dataset.ok = '1'; b.textContent = 'دوس تاني للتأكيد'; return; }
+    await act('/api/forget', {}, 'اتمسحت');
+    tab = 'setup';
+    render();
+    return;
+  }
+});
+
+document.addEventListener('change', async (event) => {
+  const el = event.target;
+  const a = el.dataset.a;
+  const mac = el.dataset.m || '';
+  if (!a) {
+    if (el.id === 'fl') { filter = el.value; render(); }
+    if (el.id === 'imp' && el.files[0]) {
+      try {
+        const payload = JSON.parse(await el.files[0].text());
+        await act('/api/restore', { backup: payload }, 'النسخة رجعت');
+      } catch (err) { toast('الملف مش مظبوط', true); }
+    }
+    return;
+  }
+  if (a === 'group') { await act('/api/group-of', { mac, group: el.value }); return; }
+  if (a === 'icon') { await act('/api/icon', { mac, icon: el.value }); return; }
+  if (a === 'name') { await act('/api/name', { mac, name: el.value.trim() }); return; }
+  if (a === 'allow') { await act('/api/allow', { mac, on: el.checked }); return; }
+});
+
+document.addEventListener('input', (event) => {
+  if (event.target.id === 'q') { search = event.target.value; renderList(); }
+});
+
+function renderList() {
+  const box = $('list');
+  if (!box) return;
+  box.innerHTML = visible().map(deviceCard).join('') || '<p class="empty">مفيش أجهزة ظاهرة.</p>';
+}
+
+document.addEventListener('toggle', (event) => {
+  const el = event.target;
+  if (el.dataset && el.dataset.panel !== undefined) openPanel = el.open ? el.dataset.panel : '';
+}, true);
+
+/* refresh the list quietly, but never while he is typing in it */
+setInterval(async () => {
+  if (tab !== 'devs' || !S.configured) return;
+  const typing = document.activeElement && document.activeElement.matches('input,select');
+  const open = document.querySelector('details[open]');
+  if (typing || open) return;
+  await load();
+}, 30000);
+
+/* open the tab named in the address, so a link can point at one screen */
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js').catch(() => {});
+}
+
+const startTab = (location.hash || '').slice(1);
+if (V[startTab]) tab = startTab;
+load();
+
+</script>
+
+</body>
+</html>
